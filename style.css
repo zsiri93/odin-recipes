@@ -1,0 +1,77 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    line-height: 1.5;
+    padding:0;
+    margin:0;
+}
+
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(228, 198, 152);
+    
+}
+
+.container {
+    width: 900px;
+    margin: 20px auto;
+    border: 2px solid rgb(148, 138, 138);   
+    background-color: rgb(241, 241, 230);
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+    
+}
+
+img {
+ max-width: 500px;
+ border: 2px solid rgb(148, 138, 138);
+ 
+}
+
+.recipe-card {
+    width: 600px;
+    margin: 20px auto;
+    padding: 50px;
+    font-size: 20px
+    
+
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Chewy'
+}
+
+ol,
+ul {
+    padding-left: 20px;
+}
+
+h1,
+h2,
+a {
+    text-transform: uppercase;
+    margin: 20px  0px  
+}
+
+a {
+    color: rgb(241, 241, 230);
+    background-color: rgb(228, 198, 152);
+    text-decoration: none;   
+    padding: 12px;
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+
+}
+
+a:hover {
+    background-color: rgb(179, 155, 119);
+}
+
+.home {
+    width: 150px;
+    margin: 20px auto;
+}
